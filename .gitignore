@@ -1,0 +1,33 @@
+# ==========================================
+# Standards Terraform à ignorer
+# ==========================================
+# Dossier local créé par "terraform init" (contient les plugins AWS volumineux)
+.terraform/
+
+# Fichiers d'état de l'infrastructure (contiennent des données sensibles en clair)
+*.tfstate
+*.tfstate.*
+
+# Fichiers de variables où vous écrirez vos clés privées (ex: votre clé Gemini)
+*.tfvars
+*.tfvars.json
+
+# Fichiers de configuration de crash ou de logs
+crash.log
+*.txt
+
+# ==========================================
+# Standards Python à ignorer (pour votre Agent IA)
+# ==========================================
+# Dossiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels locaux
+.venv/
+venv/
+ENV/
+
+# Fichiers d'environnement secrets
+.env
